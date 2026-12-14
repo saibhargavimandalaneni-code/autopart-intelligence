@@ -1,0 +1,38 @@
+{
+    "Machine Failure": {
+        "Accuracy": 0.984,
+        "Precision": 0.78125,
+        "Recall": 0.7352941176470589,
+        "F1 Score": 0.7575757575757576,
+        "ROC AUC": 0.9622838265741078,
+        "Average Precision": 0.7920582934001874,
+        "Confusion Matrix": [
+            [
+                1918,
+                14
+            ],
+            [
+                18,
+                50
+            ]
+        ]
+    },
+    "Production Disruption": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1 Score": 1.0,
+        "ROC AUC": 1.0,
+        "Average Precision": 1.0,
+        "Confusion Matrix": [
+            [
+                131,
+                0
+            ],
+            [
+                0,
+                469
+            ]
+        ]
+    }
+}
